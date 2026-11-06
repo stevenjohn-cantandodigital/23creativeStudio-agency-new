@@ -31,10 +31,10 @@ export const hero = {
 };
 
 export const journey = [
-  { n: "01", slug: "strategy", name: "Strategy", text: "Get clear before anything is built — positioning, offer, and the plan that connects every stage of growth." },
-  { n: "02", slug: "build", name: "Build", text: "We build the digital infrastructure that turns visitors into revenue — fast websites, landing pages, apps, and integrations that actually perform." },
-  { n: "03", slug: "attract", name: "Attract", text: "We put you in front of buyers who are already looking for what you sell — through search, paid ads, and local channels that drive qualified traffic." },
-  { n: "04", slug: "engage", name: "Engage", text: "We create content and communication systems that earn trust and keep your brand top-of-mind until prospects are ready to become customers." },
+  { n: "01", slug: "brand", name: "Brand", text: "We define who you are and how you show up — positioning, messaging, and a brand identity people recognize and remember." },
+  { n: "02", slug: "create", name: "Create", text: "We produce the content that earns attention — photo, video, short-form, and campaign creative designed to perform, not just post." },
+  { n: "03", slug: "launch", name: "Launch", text: "We design and build the digital presence that turns attention into revenue — fast websites, landing pages, apps, and integrations." },
+  { n: "04", slug: "attract", name: "Attract", text: "We put you in front of buyers who are already looking for what you sell — through search, paid ads, and local channels that drive qualified traffic." },
   { n: "05", slug: "convert", name: "Convert", text: "Turn traffic into real opportunity with conversion paths, lead capture, and landing pages built to perform." },
   { n: "06", slug: "automate", name: "Automate", text: "We set up systems that follow up, nurture, and close deals automatically — so no lead falls through the cracks and your sales process runs 24/7." },
   { n: "07", slug: "measure", name: "Measure", text: "End guesswork with real data — tracking, attribution, and dashboards that show exactly what's working." },
