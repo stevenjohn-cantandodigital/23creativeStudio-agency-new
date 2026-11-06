@@ -1,6 +1,5 @@
 import Header from "@/components/Header";
 import HeroStage from "@/components/HeroStage";
-import AskPill from "@/components/AskPill";
 import TeamTabs from "@/components/TeamTabs";
 import ProcessReel from "@/components/ProcessReel";
 import Faq from "@/components/Faq";
@@ -389,7 +388,6 @@ export default function Home() {
         </div>
       </footer>
 
-      <AskPill />
       <Reveal />
     </>
   );

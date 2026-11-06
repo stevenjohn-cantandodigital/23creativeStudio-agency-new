@@ -132,19 +132,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .scard-name { font-size: 30px; font-weight: 600; letter-spacing: -0.03em; }
 .scard-text { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.78); margin-top: 8px; }
 
-/* ===== Ask pill (fixed) ===== */
-.ask {
-  position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 55;
-  width: min(352px, calc(100vw - 32px)); height: 50px; padding: 0 8px 0 20px; border-radius: 999px;
-  display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  background: var(--fg); color: #333; font-size: 13px;
-  box-shadow: 0 10px 30px rgba(0,0,0,.4), 0 0 0 4px rgba(255,255,255,.06);
-}
-.ask-text { overflow: hidden; white-space: nowrap; text-overflow: clip; flex: 1; text-align: left; }
-.ask-caret { display: inline-block; width: 1px; height: 14px; background: #333; margin-left: 1px; vertical-align: -2px; animation: blink 1s steps(1) infinite; }
-.ask-icon { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: #111; }
-@keyframes blink { 50% { opacity: 0; } }
-
 /* ===== Marquee (clients) ===== */
 .clients { padding: 88px 0 120px; }
 .clients-label { text-align: center; margin-bottom: 36px; }
