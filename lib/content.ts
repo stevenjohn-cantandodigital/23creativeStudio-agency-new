@@ -19,9 +19,9 @@ export const site = {
 
 export const nav = [
   { label: "Home", href: "/" },
-  { label: "About", href: "#team" },
-  { label: "Services", href: "#system" },
-  { label: "Insights", href: "#process" },
+  { label: "About", href: "/#team" },
+  { label: "Services", href: "/#system" },
+  { label: "Insights", href: "/#process" },
 ];
 
 export const hero = {
@@ -31,14 +31,14 @@ export const hero = {
 };
 
 export const journey = [
-  { n: "01", name: "Strategy", text: "Get clear before anything is built — positioning, offer, and the plan that connects every stage of growth." },
-  { n: "02", name: "Build", text: "We build the digital infrastructure that turns visitors into revenue — fast websites, landing pages, apps, and integrations that actually perform." },
-  { n: "03", name: "Attract", text: "We put you in front of buyers who are already looking for what you sell — through search, paid ads, and local channels that drive qualified traffic." },
-  { n: "04", name: "Engage", text: "We create content and communication systems that earn trust and keep your brand top-of-mind until prospects are ready to become customers." },
-  { n: "05", name: "Convert", text: "Turn traffic into real opportunity with conversion paths, lead capture, and landing pages built to perform." },
-  { n: "06", name: "Automate", text: "We set up systems that follow up, nurture, and close deals automatically — so no lead falls through the cracks and your sales process runs 24/7." },
-  { n: "07", name: "Measure", text: "End guesswork with real data — tracking, attribution, and dashboards that show exactly what's working." },
-  { n: "08", name: "Scale", text: "Make growth sustainable and compounding — expand what's working and keep every layer aligned." },
+  { n: "01", slug: "strategy", name: "Strategy", text: "Get clear before anything is built — positioning, offer, and the plan that connects every stage of growth." },
+  { n: "02", slug: "build", name: "Build", text: "We build the digital infrastructure that turns visitors into revenue — fast websites, landing pages, apps, and integrations that actually perform." },
+  { n: "03", slug: "attract", name: "Attract", text: "We put you in front of buyers who are already looking for what you sell — through search, paid ads, and local channels that drive qualified traffic." },
+  { n: "04", slug: "engage", name: "Engage", text: "We create content and communication systems that earn trust and keep your brand top-of-mind until prospects are ready to become customers." },
+  { n: "05", slug: "convert", name: "Convert", text: "Turn traffic into real opportunity with conversion paths, lead capture, and landing pages built to perform." },
+  { n: "06", slug: "automate", name: "Automate", text: "We set up systems that follow up, nurture, and close deals automatically — so no lead falls through the cracks and your sales process runs 24/7." },
+  { n: "07", slug: "measure", name: "Measure", text: "End guesswork with real data — tracking, attribution, and dashboards that show exactly what's working." },
+  { n: "08", slug: "scale", name: "Scale", text: "Make growth sustainable and compounding — expand what's working and keep every layer aligned." },
 ];
 
 export const flow = ["Brand", "Website", "Lead Capture", "CRM Management", "Automation", "Analytics", "Revenue"];
@@ -245,9 +245,9 @@ export const seo = [
 ];
 
 export const footerServices = [
-  { label: "Brand Foundation", href: "#system" },
-  { label: "Digital Platform", href: "#system" },
-  { label: "Growth Engine", href: "#system" },
-  { label: "Content System", href: "#system" },
-  { label: "Optimization Layer", href: "#system" },
+  { label: "Brand Foundation", href: "/#system" },
+  { label: "Digital Platform", href: "/#system" },
+  { label: "Growth Engine", href: "/#system" },
+  { label: "Content System", href: "/#system" },
+  { label: "Optimization Layer", href: "/#system" },
 ];
