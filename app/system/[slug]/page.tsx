@@ -5,6 +5,7 @@ import Book from "@/components/Book";
 import Footer from "@/components/Footer";
 import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
+import TiltCard from "@/components/TiltCard";
 import { looks, Mini, isLight } from "@/components/StageArt";
 import { ArrowL, ArrowR, ArrowUR, Check } from "@/components/icons";
 import { stages } from "@/lib/stages";
@@ -60,15 +61,17 @@ export default async function StagePage({ params }: Props) {
                   <a href="#included" className="link-u">What&rsquo;s included <ArrowUR /></a>
                 </div>
               </div>
-              <div className="sp-card" style={{ background: looks[idx], color: light ? "#111" : "#fafafa" }}>
+              <div className="sp-card-wrap">
+              <TiltCard className="sp-card" style={{ background: looks[idx], color: light ? "#111" : "#fafafa" }}>
                 <div className="scard-inner" style={{ padding: 28 }}>
-                  <div className="scard-n" style={light ? { color: "#555" } : undefined}>{s.n} / 08</div>
-                  <Mini i={idx} />
-                  <div>
+                  <div className="scard-n" data-depth="1" style={light ? { color: "#555" } : undefined}>{s.n} / 08</div>
+                  <div data-depth="3"><Mini i={idx} /></div>
+                  <div data-depth="2">
                     <div className="sp-card-name">{s.name}</div>
                     <div className="sp-card-tags">{s.tags.map((t) => (<span key={t}>{t}</span>))}</div>
                   </div>
                 </div>
+              </TiltCard>
               </div>
             </div>
           </div>
