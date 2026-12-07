@@ -9,7 +9,7 @@ export default function Header() {
       <header className="header">
         <nav className="nav" aria-label="Main">
           <a href="/" className="nav-logo" aria-label="23creativeStudio home">
-            <img src="/logo.png" alt="23creativeStudio — Two Three Creative Studio" width={62} height={34} />
+            <img src="/logo.png" alt="23creativeStudio — Two Three Creative Studio" width={146} height={80} />
           </a>
           <div className="nav-links">
             <span className="nav-slash" aria-hidden="true">/</span>
